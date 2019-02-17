@@ -16,13 +16,13 @@ $ sudo docker build -t roboy_tr .
 ```
 
 **Run**  
-* Run the Docker container as `roboy_tr_server` and forward the rosbridge port:
+* Run the Docker container as `roboy_tr_rc_server` and forward the rosbridge port:
 ```
-$ sudo docker run -it -d -p 192.168.1.32:9090:9090 --name roboy_tr_server roboy_tr
+$ sudo docker run -it -d -p 192.168.1.32:9090:9090 --name roboy_tr_rc_server roboy_tr
 ```
 * Enter the container shell:
 ```
-$ docker exec -it roboy_tr_server bash
+$ docker exec -it roboy_tr_rc_server bash
 ```
 * Establish the communication with Unity in the container shell:
 ```
@@ -30,7 +30,7 @@ $ docker exec -it roboy_tr_server bash
 ```
 * Enter a new container shell:
 ```
-$ docker exec -it roboy_tr_server bash
+$ docker exec -it roboy_tr_rc_server bash
 ```
 * Launch the control nodes in the new container shell:
 ```
