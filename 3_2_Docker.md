@@ -12,7 +12,7 @@ $ git checkout devel
 * Build the Docker image:
 ```
 $ cd ~/TeleRikshaw/RaspberryPi/docker
-$ sudo docker build -t roboy_tr .
+$ sudo docker build -t roboy_tr -f Rickshaw_control .
 ```
 
 **Run**  

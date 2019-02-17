@@ -11,8 +11,8 @@ $ git checkout devel
 ```
 * Build the Docker image:
 ```
-$ cd ~/TeleRikshaw/RaspberryPi/docker
-$ sudo docker build -t roboy_tr .
+$ cd ~/TeleRikshaw/Docker
+$ sudo docker build -t roboy_tr -f RC_car_control .
 ```
 
 **Run**  
