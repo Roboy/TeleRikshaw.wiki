@@ -1,5 +1,5 @@
 **1.** Setup RaspberryPi for RC car control  
-**1.1.** Step-by-step instructions  
+**1.1** Step-by-step instructions  
 **1.2** Docker instructions  
 **2.** Setup RaspberryPi for video streaming  
 **2.1** Setup video streaming with RPiCamWebInterface  
