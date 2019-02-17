@@ -28,7 +28,7 @@ $ source ~/catkin_ws/devel/setup.bash
 ```
 $ roslaunch file_server unity_communication.launch
 ```
-* Launch the control ROS nodes:
+* Launch the control nodes:
 ```
 $ roslaunch stan_control subscribers.launch
 ```
