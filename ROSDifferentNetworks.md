@@ -1,36 +1,31 @@
-# 1.1 Step-by-step instructions  
-**Prerequisites**  
-* Ubuntu MATE 16.04 on RaspberryPi 3B+
+# Setup for ROS across different networks
 
-**Installation**  
-* [Install ROS kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
-* [Setup your catkin_ws](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
-* Install the required ROS packages:  
-```
-$ sudo apt-get install ros-kinetic-rosbridge-server
-```
-* Get the TeleRickshaw repository:
-```
-$ git clone https://github.com/Roboy/TeleRikshaw
-$ git checkout devel
-```
-* Move the ROS files to your catkin_ws:
-```
-$ mv TeleRickshaw/RaspberryPi/src ~/catkin_ws/src/
-```
-* Source your catkin_ws:
-```
-$ source ~/catkin_ws/devel/setup.bash
-```
+The described settings easily work if all ROS nodes are in the same network. However, the Rickshaw and RC car should be mobile and move far away from the VR station as well, which requires the Rickshaw and RC car to be in a different network, for instance LTE.
 
-**Run**
-* Establish the communication with Unity:
-```
-$ roslaunch file_server unity_communication.launch
-```
-* Launch the control nodes:
-```
-$ roslaunch stan_control subscribers.launch
-```
+To achieve this, [husarnet](https://husarion.com/) is used. It is a P2P VPN network dedicated for robots, autonomous vehicles and industrial IoT applications and allows to connect devices without any central cloud forwarding traffic. 
 
-<!-- TODO: Unity insert ip address etc -->
+* Install [husarnet](https://husarion.com/) on each device:
+```
+curl https://install.husarnet.com/install.sh | sudo bash
+```
+* Register and login to the [Husarnet Dashboard](https://app.husarnet.com/)
+* Add a new network in the Web GUI:
+```
+Create Network
+```
+* On each device setup the network environment by pasting the following in the `bashrc`:
+```
+export ROS_MASTER_URI=http://master:11311
+export ROS_IPV6=on
+export ROS_HOSTNAME=<same_name_as_device_name_in_Web_GUI>
+```
+* Setup husarnet for each device by:
+```
+$ sudo husarnet websetup
+```
+* You will get a response similiar to:
+```
+Go to https://app.husarnet.com/husarnet/fc94cd22622bf708b9bb22d5589275fa8832943ffdb0175bff7e16ce to manage your network from web browser.
+```
+* Click on that link and register each device in the Web GUI (choose the device name to be the same as the ROS_HOSTNAME above)
+* Specify the device where ROS master will be running in the Web GUI
