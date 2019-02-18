@@ -1,15 +1,19 @@
 # 1. Setup for RC car control  
 ![RC car control architecture](https://github.com/Roboy/TeleRikshaw/wiki/img/RCCarControl.png)  
 As depicted above, Unity publishes to the following topics via [ROS#](https://github.com/siemens/ros-sharp):  
+
 | topic | type | 
 | ----- | ---- |
 | direction_car  | std_msgs/String  |
 | speed_car  | std_msgs/String  |
 | music  | std_msgs/String  |
+
 Unity also subscribes to the following topics via [ROS#](https://github.com/siemens/ros-sharp):  
+
 | topic | type | 
 | ----- | ---- |
 | speed | std_msgs/String  |
+
 On the RaspberryPi some ROS nodes process these topics and read/write to/from the serial port of the Arduino, so that the RC car behaves accordingly.  
 
 ---
