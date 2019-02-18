@@ -1,29 +1,21 @@
-# 2.1 Setup video streaming with [RPiCamWebInterface]([RPiCamWebInterface](https://elinux.org/RPi-Cam-Web-Interface))   
-**Prerequisites**
-* Ubuntu MATE on RaspberryPi 3B+
-* connected RaspberryPi camera
+# 2.1.1 Unity setup
+**Prerequisites**  
+* Unity 2018.3
+* Tutorial [2.1](https://github.com/Roboy/TeleRikshaw/wiki/RaspiVideo_RPiCamWebInterface)
 
-**Installation**
-* Enable and setup RaspberryPi camera:
+**Installation**  
+* Get the TeleRickshaw repository:
 ```
-$ sudo rpi-update
-$ sudo raspi-config # select Interface Options and enable camera
+$ git clone https://github.com/Roboy/TeleRikshaw
+$ git checkout devel
 ```
-* Reboot RaspberryPi
-* Setup [RPi Cam Web Interface](https://elinux.org/RPi-Cam-Web-Interface):
+* Open the TeleRickshaw [Unity project](https://github.com/Roboy/TeleRikshaw/tree/devel/Unity)
+* Select the GameObject `ScreenDisplay` in the Hierarchy window
+* Change the `M Url` of the script `Stream Video` in the Inspector window to:
 ```
-$ sudo apt-get update
-$ sudo apt-get dist-upgrade
-$ git clone https://github.com/silvanmelchior/RPi_Cam_Web_Interface.git
-$ cd RPi_Cam_Web_Interface
-$ ./install.sh
+http://YOUR_RASPBERRYPI_IP/html/cam_pic.php
 ```
 
-**Run**
-* make sure the camera is not used by any process
-* start camera software:
-```
-$ ./start.sh
-```
+**Run**  
+* Press the Play Button
 
-<!-- TODO: Test with browser etc. and Unity-->

@@ -18,6 +18,10 @@ $ git clone https://github.com/silvanmelchior/RPi_Cam_Web_Interface.git
 $ cd RPi_Cam_Web_Interface
 $ ./install.sh
 ```
+* Note your IP address for the upcoming [Unity setup](https://github.com/Roboy/TeleRikshaw/wiki/RaspiVideo_RPiCamWebInterface_Unity):
+```
+$ ifconfig
+```
 
 **Run**
 * make sure the camera is not used by any process
@@ -25,5 +29,7 @@ $ ./install.sh
 ```
 $ ./start.sh
 ```
-
-<!-- TODO: Test with browser etc. and Unity-->
+* open your Browser and insert the following address to directly check your video stream:
+```
+http://YOUR_RASPBERRYPI_IP/html/cam_pic.php
+```
