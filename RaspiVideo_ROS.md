@@ -31,6 +31,10 @@ $ mv TeleRickshaw/RaspberryPi/src ~/catkin_ws/src/
 ```
 $ source ~/catkin_ws/devel/setup.bash
 ```
+* Note your IP address for the upcoming [Unity setup](https://github.com/Roboy/TeleRikshaw/wiki/RaspiVideo_ROS_Unity):
+```
+$ ifconfig
+```
 
 **Run**
 * Establish the communication with Unity:
