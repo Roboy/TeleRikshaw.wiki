@@ -36,5 +36,3 @@ $ roslaunch file_server unity_communication.launch
 ```
 $ roslaunch stan_control subscribers.launch
 ```
-
-<!-- TODO: Unity insert ip address etc -->
