@@ -1,11 +1,11 @@
 ![TeleRickshaw Logo](https://github.com/Roboy/TeleRikshaw/wiki/img/TeleRickshawLogo.jpeg)
 # Getting Started
 
-## [1. Setup RaspberryPi for RC car control](https://github.com/Roboy/TeleRikshaw/wiki/RCControl)  
+## [1. Setup for RC car control](https://github.com/Roboy/TeleRikshaw/wiki/RCControl)  
 * [1.1 Step-by-step instructions](https://github.com/Roboy/TeleRikshaw/wiki/RCControl_StepByStep)  
 * [1.2 Docker instructions](https://github.com/Roboy/TeleRikshaw/wiki/RCControl_Docker)  
 * [1.3 Unity setup](https://github.com/Roboy/TeleRikshaw/wiki/RCControl_Unity)
-## [2. Setup RaspberryPi for video streaming](https://github.com/Roboy/TeleRikshaw/wiki/RaspiVideo)  
+## [2. Setup for video streaming](https://github.com/Roboy/TeleRikshaw/wiki/RaspiVideo)  
 * [2.1 Setup video streaming with RPiCamWebInterface](https://github.com/Roboy/TeleRikshaw/wiki/RaspiVideo_RPiCamWebInterface)  
   * [2.1.1 Unity setup](https://github.com/Roboy/TeleRikshaw/wiki/RaspiVideo_RPiCamWebInterface_Unity)
 * [2.2 Setup video streaming with ROS](https://github.com/Roboy/TeleRikshaw/wiki/RaspiVideo_ROS)  

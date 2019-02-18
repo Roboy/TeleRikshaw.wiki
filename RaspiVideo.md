@@ -1,5 +1,5 @@
-# 2. Setup RaspberryPi for video streaming  
-The following tutorials describe different methods to setup a RaspberryPi for video streaming:  
+# 2. Setup for video streaming  
+The following tutorials describe the Unity setup as well as different methods to setup a RaspberryPi for video streaming:  
 * [2.1 Setup video streaming with RPiCamWebInterface](https://github.com/Roboy/TeleRikshaw/wiki/RaspiVideo_RPiCamWebInterface)  
   * [2.1.1 Unity setup](https://github.com/Roboy/TeleRikshaw/wiki/RaspiVideo_RPiCamWebInterface_Unity)  
 * [2.2 Setup video streaming with ROS](https://github.com/Roboy/TeleRikshaw/wiki/RaspiVideo_ROS)  
