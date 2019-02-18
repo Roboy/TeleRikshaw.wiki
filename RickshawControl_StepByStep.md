@@ -26,6 +26,10 @@ $ source ~/catkin_ws/devel/setup.bash
 $ cd ~/catkin_ws/src/rickshaw_control/src
 $ chmod +x speed_handler.py
 ```
+* Note your IP address for the upcoming [Unity setup](https://github.com/Roboy/TeleRikshaw/wiki/RickshawControl_Unity):
+```
+$ ifconfig
+```
 
 **Run**
 * Establish the communication with Unity:
@@ -36,5 +40,3 @@ $ roslaunch file_server unity_communication.launch
 ```
 $ rosrun rickshaw_control speed_handler
 ```
-
-<!-- TODO: Test with rostopic echo and Unity -->
