@@ -4,14 +4,14 @@ As depicted above, Unity publishes to the following topics via [ROS#](https://gi
 
 | topic | type | 
 | ----- | ---- |
-| cmd_vel  | geometry_msgs/Twist  |
+| `cmd_vel`  | geometry_msgs/Twist  |
 
 Unity also subscribes to the following topics via [ROS#](https://github.com/siemens/ros-sharp):  
 
 | topic | type | 
 | ----- | ---- |
-| speed | std_msgs/String  |
-| battery | std_msgs/String  |
+| `speed` | std_msgs/String  |
+| `battery` | std_msgs/String  |
 
 On the Rickshaw a ROS node processes these topics, so that the Rickshaw behaves accordingly.
 

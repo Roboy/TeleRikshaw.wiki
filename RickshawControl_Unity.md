@@ -25,14 +25,14 @@ ws://RICKSHAW_IP:9090
 
 | topic | type | 
 | ----- | ---- |
-| cmd_vel  | geometry_msgs/Twist  |
+| `cmd_vel`  | geometry_msgs/Twist  |
 
 * Unity subscribes to the following Rickshaw topics:
 
 | topic | type | 
 | ----- | ---- |
-| speed | std_msgs/String  |
-| battery | std_msgs/String  |
+| `speed` | std_msgs/String  |
+| `battery` | std_msgs/String  |
 
 * You can easily check it in a new terminal on the Rickshaw computer by:
 ```

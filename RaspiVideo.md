@@ -8,9 +8,9 @@ As depicted above, Unity subscribes to the following topics via [ROS#](https://g
 
 | topic | type | 
 | ----- | ---- |
-| image/compressed  | sensor_msgs/CompressedImage  |
+| `image/compressed`  | sensor_msgs/CompressedImage  |
 
-On the RaspberryPi the ROS node [raspicam_node](https://github.com/UbiquityRobotics/raspicam_node) wraps the video stream from the RaspberryPi camera into a ROS topic of type [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html). Another node converts this topic to the type [sensor_msgs/CompressedImage](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CompressedImage.html) to reduce the data load.
+On the RaspberryPi the ROS node [`raspicam_node`](https://github.com/UbiquityRobotics/raspicam_node) wraps the video stream from the RaspberryPi camera into a ROS topic of type [sensor_msgs/Image](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html). Another node converts this topic to the type [sensor_msgs/CompressedImage](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/CompressedImage.html) to reduce the data load.
 
 ---
 

@@ -33,7 +33,7 @@ ws://YOUR_RASPBERRYPI_IP:9090
 
 | topic | type | 
 | ----- | ---- |
-| raspicam_node/image_repub/compressed  | sensor_msgs/CompressedImage  |
+| `raspicam_node/image_repub/compressed`  | sensor_msgs/CompressedImage  |
 
 * You can easily check it in a new terminal on your RaspberryPi by:
 ```

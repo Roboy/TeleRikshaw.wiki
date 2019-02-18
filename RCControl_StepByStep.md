@@ -4,7 +4,7 @@
 
 **Installation**  
 * [Install ROS kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu)
-* [Setup your catkin_ws](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
+* [Setup your `catkin_ws`](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
 * Install the required ROS packages:  
 ```
 $ sudo apt-get install ros-kinetic-rosbridge-server
@@ -14,11 +14,11 @@ $ sudo apt-get install ros-kinetic-rosbridge-server
 $ git clone https://github.com/Roboy/TeleRikshaw
 $ git checkout devel
 ```
-* Move the ROS files to your catkin_ws:
+* Move the ROS files to your `catkin_ws`:
 ```
 $ mv TeleRickshaw/RaspberryPi/src ~/catkin_ws/src/
 ```
-* Source your catkin_ws:
+* Source your `catkin_ws`:
 ```
 $ source ~/catkin_ws/devel/setup.bash
 ```

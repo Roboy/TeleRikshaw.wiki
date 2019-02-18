@@ -1,7 +1,7 @@
 # 3.1 Step-by-step instructions  
 **Prerequisites**
 * Ubuntu 16.04
-* ROS kinetic with catkin_ws
+* ROS kinetic with `catkin_ws`
 
 **Installation**
 * Install the required ROS packages:
@@ -13,11 +13,11 @@ $ sudo apt-get install ros-kinetic-rosbridge-server
 $ git clone https://github.com/Roboy/TeleRikshaw
 $ git checkout devel
 ```
-* Move the ROS files to your catkin_ws:
+* Move the ROS files to your `catkin_ws`:
 ```
 $ mv TeleRickshaw/RaspberryPi/src ~/catkin_ws/src/
 ```
-* Source your catkin_ws:
+* Source your `catkin_ws`:
 ```
 $ source ~/catkin_ws/devel/setup.bash
 ```

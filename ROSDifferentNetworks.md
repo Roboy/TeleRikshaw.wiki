@@ -27,5 +27,5 @@ $ sudo husarnet websetup
 ```
 Go to https://app.husarnet.com/husarnet/fc94cd22622bf708b9bb22d5589275fa8832943ffdb0175bff7e16ce to manage your network from web browser.
 ```
-* Click on that link and register each device in the Web GUI (choose the device name to be the same as the ROS_HOSTNAME above)
+* Click on that link and register each device in the Web GUI (choose the device name to be the same as the `ROS_HOSTNAME` above)
 * Specify the device where ROS master will be running in the Web GUI

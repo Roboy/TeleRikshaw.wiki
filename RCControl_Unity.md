@@ -25,15 +25,15 @@ ws://YOUR_RASPBERRYPI_IP:9090
 
 | topic | type | 
 | ----- | ---- |
-| direction_car  | std_msgs/String  |
-| speed_car  | std_msgs/String  |
-| music  | std_msgs/String  |
+| `direction_car`  | std_msgs/String  |
+| `speed_car`  | std_msgs/String  |
+| `music`  | std_msgs/String  |
 
 * Unity subscribes to the following RC car topics:
 
 | topic | type | 
 | ----- | ---- |
-| speed | std_msgs/String  |
+| `speed` | std_msgs/String  |
 
 * You can easily check it in a new terminal on your RaspberryPi by:
 ```
