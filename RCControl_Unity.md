@@ -28,6 +28,7 @@ ws://YOUR_RASPBERRYPI_IP:9090
 | direction_car  | std_msgs/String  |
 | speed_car  | std_msgs/String  |
 | music  | std_msgs/String  |
+| cmd_vel  | geometry_msgs/Twist  |
 
 * Unity subscribes to the following topics:
 
@@ -35,5 +36,9 @@ ws://YOUR_RASPBERRYPI_IP:9090
 | ----- | ---- |
 | speed | std_msgs/String  |
 | battery  | std_msgsString  |
-| cmd_vel  | geometry_msgs/Twist  |
+
+* You can easily check it in a new terminal on your RaspberryPi by:
+```
+$ rostopic list
+```
 
