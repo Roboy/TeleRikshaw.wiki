@@ -21,21 +21,19 @@ ws://YOUR_RASPBERRYPI_IP:9090
 
 **Test with ROS**  
 * The terminal where you launched `unity_communication.launch` will show that a client is connected
-* Unity publishes to the following topics:  
+* Unity publishes to the following RC car topics:  
 
 | topic | type | 
 | ----- | ---- |
 | direction_car  | std_msgs/String  |
 | speed_car  | std_msgs/String  |
 | music  | std_msgs/String  |
-| cmd_vel  | geometry_msgs/Twist  |
 
-* Unity subscribes to the following topics:
+* Unity subscribes to the following RC car topics:
 
 | topic | type | 
 | ----- | ---- |
 | speed | std_msgs/String  |
-| battery  | std_msgsString  |
 
 * You can easily check it in a new terminal on your RaspberryPi by:
 ```
