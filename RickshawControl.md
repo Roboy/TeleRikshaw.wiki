@@ -21,3 +21,5 @@ The following tutorials describe how to setup Unity and the ROS environment on t
 * [3.1 Step-by-step instructions](https://github.com/Roboy/TeleRikshaw/wiki/RickshawControl_StepByStep)  
 * [3.2 Docker instructions](https://github.com/Roboy/TeleRikshaw/wiki/RickshawControl_Docker)  
 * [3.3 Unity setup](https://github.com/Roboy/TeleRikshaw/wiki/RickshawControl_Unity)
+
+Right now, the setting is tested with the ROS environment of the simulated Rickshaw. Instructions on how to install the simulation environment can be found [here](https://github.com/Roboy/autonomous_driving_src/tree/gazebo).
