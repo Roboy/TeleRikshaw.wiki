@@ -1,3 +1,4 @@
+![TeleRickshaw Logo](/img/TeleRickshawLogo.jpeg)
 # Getting Started
 
 ## [1. Setup RaspberryPi for RC car control](https://github.com/Roboy/TeleRikshaw/wiki/RCControl)  
