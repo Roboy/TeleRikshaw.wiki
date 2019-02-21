@@ -7,7 +7,7 @@
 * [Setup your `catkin_ws`](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
 * Install the required ROS packages:  
 ```
-$ sudo apt-get install ros-kinetic-rosbridge-server
+$ sudo apt-get install ros-kinetic-rosbridge-server ros-kinetic-rosserial-arduino ros-kinetic-rosserial
 ```
 * Get the TeleRickshaw repository:
 ```
