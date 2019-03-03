@@ -9,30 +9,27 @@
 $ git clone https://github.com/Roboy/TeleRikshaw
 $ git checkout devel
 ```
-* Build the Docker image:
+* Build the Docker images:
 ```
 $ cd ~/TeleRikshaw/RaspberryPi/docker
-$ sudo docker build -t roboy_tr -f Rickshaw_control .
+$ sudo docker build -t roboy_tr_rickshaw -f Rickshaw_control .
+$ sudo docker build -t roboy_tr_unity -f Unity_communication .
 ```
 
 **Run**  
-* Run the Docker container as `roboy_tr_server` and forward the rosbridge port:
+* Run the Docker container as `roboy_tr_rickshaw`:
 ```
-$ sudo docker run -it -d -p 192.168.1.32:9090:9090 --name roboy_tr_server roboy_tr
+$ sudo docker run -it --name roboy_tr_rickshaw roboy_tr_rickshaw
 ```
-* Enter the container shell:
+* Launch the processing node in the container shell:
 ```
-$ docker exec -it roboy_tr_server bash
+> rosrun rickshaw_control speed_handler.py
+```
+* Run the Docker container as `roboy_tr_unity` and forward the rosbridge port:
+```
+$ sudo docker run -it -p 192.168.1.32:9090:9090 --name roboy_tr_unity roboy_tr_unity
 ```
 * Establish the communication with Unity in the container shell:
 ```
 > roslaunch file_server unity_communication.launch
-```
-* Enter a new container shell:
-```
-$ docker exec -it roboy_tr_server bash
-```
-* Launch the processing nodes in the new container shell:
-```
-> rosrun rickshaw_control speed_handler
 ```
