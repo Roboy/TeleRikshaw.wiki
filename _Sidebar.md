@@ -15,4 +15,5 @@
 [**3.3** Unity setup](https://github.com/Roboy/TeleRikshaw/wiki/RickshawControl_Unity)
 
 # Additional information
-[Setup ROS across different networks](https://github.com/Roboy/TeleRikshaw/wiki/ROSDifferentNetworks)
+* [Setup ROS across different networks](https://github.com/Roboy/TeleRikshaw/wiki/ROSDifferentNetworks)
+* [How to configure the environment to use the Docker image with ROS](https://github.com/Roboy/TeleRikshaw/wiki/HowTo_ROSDocker)
