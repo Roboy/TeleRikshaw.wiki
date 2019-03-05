@@ -11,7 +11,7 @@ $ git checkout devel
 ```
 * Build the Docker images:
 ```
-$ cd ~/TeleRikshaw/RaspberryPi/docker
+$ cd ~/TeleRikshaw/RaspberryPi/Docker
 $ sudo docker build -t roboy_tr_rickshaw -f Rickshaw_control .
 $ sudo docker build -t roboy_tr_unity -f Unity_communication .
 ```
