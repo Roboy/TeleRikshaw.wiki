@@ -30,7 +30,7 @@ $ sudo docker exec -it roboy_tr bash
 > export ROS_MASTER_URI=http://192.168.0.116:11311/
 > export ROS_IP=192.168.0.116
 ```
-* Run the speed node:
+* Run the speed node in the Docker container shell:
 ```
 > rosrun rickshaw_control speed_handler.py
 ```
