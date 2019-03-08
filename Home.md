@@ -18,3 +18,4 @@
 # Additional information
 * [Setup ROS across different networks](https://github.com/Roboy/TeleRikshaw/wiki/ROSDifferentNetworks)
 * [How to configure the environment to use the Docker image with ROS](https://github.com/Roboy/TeleRikshaw/wiki/HowTo_ROSDocker)
+* [How to launch the TeleRickshaw nodes on Leia](https://github.com/Roboy/TeleRikshaw/wiki/HowTo_LaunchLeia)
