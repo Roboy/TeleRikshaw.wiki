@@ -14,7 +14,7 @@ Unity also subscribes to the following topics via [ROS#](https://github.com/siem
 | ----- | ---- |
 | `speed` | std_msgs/String  |
 
-On the RaspberryPi some ROS nodes process these topics and read/write to/from the serial port of the Arduino, so that the RC car behaves accordingly.  
+On the RaspberryPi some ROS nodes process these topics and read/write to/from the serial port of the Arduino using [rosserial_arduino](wiki.ros.org/rosserial_arduino) and [rosserial_python](http://wiki.ros.org/rosserial_python) , so that the RC car behaves accordingly.  
 
 ---
 
