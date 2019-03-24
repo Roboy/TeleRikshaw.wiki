@@ -9,27 +9,40 @@
 $ git clone https://github.com/Roboy/TeleRikshaw
 $ git checkout devel
 ```
-* Build the Docker images:
+* Build the Docker image:
 ```
 $ cd ~/TeleRikshaw/RaspberryPi/Docker
-$ sudo docker build -t roboy_tr_rickshaw -f Rickshaw_control .
-$ sudo docker build -t roboy_tr_unity -f Unity_communication .
+$ sudo docker build -t roboy_tr -f TeleRickshaw_complete .
 ```
 
 **Run**  
-* Run the Docker container as `roboy_tr_rickshaw`:
+* Run the Docker container as `roboy_tr` and setup the network connection between host and Docker container:
 ```
-$ sudo docker run -it --name roboy_tr_rickshaw roboy_tr_rickshaw
+$ sudo docker run -it -d --network=host --name roboy_tr roboy_tr:latest bash
 ```
-* Launch the processing node in the container shell:
+* Enter a Docker container shell:
 ```
-> rosrun rickshaw_control speed_handler.py
+$ sudo docker exec -it roboy_tr bash
 ```
-* Run the Docker container as `roboy_tr_unity` and forward the rosbridge port:
+* Set the environment variables in the container shell:
 ```
-$ sudo docker run -it -p 192.168.1.32:9090:9090 --name roboy_tr_unity roboy_tr_unity
+> export ROS_MASTER_URI=<HOST_IP>:11311/
+> export ROS_IP=<HOST_IP>
 ```
-* Establish the communication with Unity in the container shell:
+* Establish the communication to Unity in the container shell:
 ```
 > roslaunch file_server unity_communication.launch
+```
+* Enter a new Docker container shell:
+```
+$ sudo docker exec -it roboy_tr bash
+```
+* Set the environment variables in the container shell:
+```
+> export ROS_MASTER_URI=<HOST_IP>:11311/
+> export ROS_IP=<HOST_IP>
+```
+* Run the speed node in the Docker container shell:
+```
+> rosrun rickshaw_control speed_handler.py
 ```

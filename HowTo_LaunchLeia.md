@@ -1,7 +1,7 @@
 # How to launch the TeleRickshaw nodes on Leia   
 
 * Access Leia via ssh   
-  * IP address: `192.168.0.116`  
+  * IP address: `192.168.0.105`  
   * password: `Roboy2016`
 
 * Run the Docker container:
@@ -14,8 +14,8 @@ $ sudo docker exec -it roboy_tr bash
 ```
 * Set the environment variables in the container shell:
 ```
-> export ROS_MASTER_URI=http://192.168.0.116:11311/
-> export ROS_IP=192.168.0.116
+> export ROS_MASTER_URI=http://192.168.0.105:11311/
+> export ROS_IP=192.168.0.105
 ```
 * Establish the communication to Unity in the container shell:
 ```
@@ -27,8 +27,8 @@ $ sudo docker exec -it roboy_tr bash
 ```
 * Set the environment variables in the container shell:
 ```
-> export ROS_MASTER_URI=http://192.168.0.116:11311/
-> export ROS_IP=192.168.0.116
+> export ROS_MASTER_URI=http://192.168.0.105:11311/
+> export ROS_IP=192.168.0.105
 ```
 * Run the speed node in the Docker container shell:
 ```
